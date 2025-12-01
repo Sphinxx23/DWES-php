@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login y Registro</title>
+    <script>
+      function toggleForms() {
+        var loginForm = document.getElementById("login-form");
+        var registerForm = document.getElementById("register-form");
+        if (loginForm.style.display === "none") {
+          loginForm.style.display = "block";
+          registerForm.style.display = "none";
+        } else {
+          loginForm.style.display = "none";
+          registerForm.style.display = "block";
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="container">
+      <div id="login-form">
+        <h2>Iniciar Sesión</h2>
+        <form action="login.php" method="POST">
+          <input
+            type="email"
+            name="email"
+            placeholder="Correo electrónico"
+            required
+          />
+          <input
+            type="password"
+            name="password"
+            placeholder="Contraseña"
+            required
+          />
+          <input type="submit" value="Entrar" />
+        </form>
+        <div class="toggle">
+          ¿No tienes cuenta? <a onclick="toggleForms()">Regístrate</a>
+        </div>
+      </div>
+
+      <div id="register-form">
+        <h2>Registrarse</h2>
+        <form action="register.php" method="POST">
+          <input type="text" name="nombre" placeholder="Nombre" required />
+          <input
+            type="email"
+            name="email"
+            placeholder="Correo electrónico"
+            required
+          />
+          <input
+            type="password"
+            name="password"
+            placeholder="Contraseña"
+            required
+          />
+          <select
+            name="role"
+            required
+            style="
+              width: 100%;
+              padding: 10px;
+              margin: 10px 0;
+              border: 1px solid #ddd;
+              border-radius: 4px;
+              box-sizing: border-box;
+            "
+          >
+            <option value="user">Usuario</option>
+            <option value="admin">Admin</option>
+          </select>
+          <input type="submit" value="Registrarse" />
+        </form>
+        <div class="toggle">
+          ¿Ya tienes cuenta? <a onclick="toggleForms()">Inicia Sesión</a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

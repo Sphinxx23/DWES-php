@@ -1,0 +1,20 @@
+[
+    {
+        "nombre": "adri",
+        "email": "adriangalileaa@gmail.com",
+        "password": "$2y$10$TtO0SSkv.Au6lO.PXsFrqOJMtLD0S7eNQUURdOnsZuH\/ghOW5SbNK",
+        "role": "user"
+    },
+    {
+        "nombre": "raulo",
+        "email": "raulote147@gmail.com",
+        "password": "$2y$10$6mulgNFW2uNFZPLCs8O06e3zSLuk8MD862TqjUlp97BpmHn0L6kmC",
+        "role": "admin"
+    },
+    {
+        "nombre": "becariosPelaos",
+        "email": "dwesbecariosinsueldo@gmail.com",
+        "password": "$2y$10$Fb3B7.vvrTXIJoxdFDbBJeCxvkag.WmyzWX21RuPzoBBKZspc8iuO",
+        "role": "user"
+    }
+]
